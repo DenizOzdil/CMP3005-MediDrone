@@ -100,7 +100,7 @@ assert is_feasible(instance, [[1, -1, 3]]) is False
 print("Negative customer ID test passed.")
 
 # Test a non-integer customer ID.
-assert is_feasible(instance, [[1, 2.5, 3]]) is False
+assert is_feasible(instance, [[1, 2.5, 3]]) is False  # pyright: ignore[reportArgumentType]
 print("Non-integer customer ID test passed.")
 
 
