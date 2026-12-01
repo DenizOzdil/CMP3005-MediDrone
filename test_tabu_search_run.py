@@ -108,6 +108,7 @@ for filename in benchmark_files:
     print("Vehicles used:", len(best_solution.routes),
           "/", instance.vehicle_limit)
     print("Iterations:", stats["iterations"])
+    print("Moves applied:", stats["move_counts"])
     print("Improvements found:", len(stats["history"]) - 1)
 
     for index, route in enumerate(best_solution.routes):
