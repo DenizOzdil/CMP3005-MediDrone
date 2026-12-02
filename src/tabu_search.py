@@ -298,8 +298,8 @@ def tabu_search(
     instance,
     initial_solution,
     time_limit=30.0,
-    min_tenure=7,
-    max_tenure=13,
+    min_tenure=15,   # chosen with the tenure study (results/tenure_study.csv)
+    max_tenure=25,
     seed=None,
     moves=ALL_MOVES,
     intra_improving_only=True
