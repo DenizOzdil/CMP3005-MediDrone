@@ -1,0 +1,92 @@
+{
+    "Tiny-7-4693": {
+        "customers": 7,
+        "seed": 4693,
+        "capacity": 20,
+        "vehicle_limit": 2,
+        "vehicles_used": 2,
+        "total_demand": 39,
+        "optimal_cost": 370.7767134062592,
+        "routes": [
+            [
+                6,
+                5,
+                1,
+                4
+            ],
+            [
+                7,
+                3,
+                2
+            ]
+        ],
+        "route_loads": [
+            19,
+            20
+        ],
+        "feasible": true,
+        "verification_method": "Exhaustive permutation and split enumeration"
+    },
+    "Tiny-8-4694": {
+        "customers": 8,
+        "seed": 4694,
+        "capacity": 20,
+        "vehicle_limit": 3,
+        "vehicles_used": 3,
+        "total_demand": 42,
+        "optimal_cost": 322.0793376860827,
+        "routes": [
+            [
+                1,
+                6,
+                8,
+                7
+            ],
+            [
+                4,
+                2,
+                3
+            ],
+            [
+                5
+            ]
+        ],
+        "route_loads": [
+            20,
+            13,
+            9
+        ],
+        "feasible": true,
+        "verification_method": "Exhaustive permutation and split enumeration"
+    },
+    "Tiny-9-4695": {
+        "customers": 9,
+        "seed": 4695,
+        "capacity": 20,
+        "vehicle_limit": 2,
+        "vehicles_used": 2,
+        "total_demand": 35,
+        "optimal_cost": 295.8874891523236,
+        "routes": [
+            [
+                7,
+                4,
+                2,
+                1,
+                6,
+                3
+            ],
+            [
+                9,
+                5,
+                8
+            ]
+        ],
+        "route_loads": [
+            20,
+            15
+        ],
+        "feasible": true,
+        "verification_method": "Exhaustive permutation and split enumeration"
+    }
+}
