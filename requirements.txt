@@ -1,0 +1,2 @@
+# Visualization dependency
+matplotlib==3.11.2
