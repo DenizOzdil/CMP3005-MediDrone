@@ -1,0 +1,3 @@
+Platform: Windows-11-10.0.26300-SP0
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+Python: 3.14.2
