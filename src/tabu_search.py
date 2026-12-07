@@ -327,8 +327,9 @@ def tabu_search(
     Returns:
       best_solution: Solution object, independently evaluated by the validator.
       stats: dictionary with the number of iterations, the running time,
-             how often each move type was applied and the convergence
-             history as a list of (seconds, best cost).
+             how often each move type was applied, the convergence
+             history as a list of (seconds, best cost) and, in
+             history_iterations, the iteration of each history entry.
     """
     rng = random.Random(seed)
     demands = instance.demands
@@ -347,6 +348,7 @@ def tabu_search(
 
     start_time = perf_counter()
     history = [(0.0, best_cost)]
+    history_iterations = [0]
     move_counts = {kind: 0 for kind in moves}
     iteration = 0
 
@@ -405,6 +407,7 @@ def tabu_search(
             best_cost = current_cost
             best_routes = [route.copy() for route in routes]
             history.append((perf_counter() - start_time, best_cost))
+            history_iterations.append(iteration + 1)
 
         iteration += 1
 
@@ -418,7 +421,8 @@ def tabu_search(
         "iterations": iteration,
         "time": perf_counter() - start_time,
         "move_counts": move_counts,
-        "history": history
+        "history": history,
+        "history_iterations": history_iterations
     }
 
     return best_solution, stats
